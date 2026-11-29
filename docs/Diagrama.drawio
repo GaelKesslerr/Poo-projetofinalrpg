@@ -1,166 +1,194 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="Página-1" id="2yTiJHSC4kRYPQ_Uiq9D">
-    <mxGraphModel dx="1125" dy="731" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram name="Página-1" id="cD1aci7azJ8amdkHsuOb">
+    <mxGraphModel dx="1354" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;nome&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;nível&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;vida&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;ataque&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;defesa&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="480" y="240" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;u&gt;+int VIDA_MAXIMA&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+int total_personagens&lt;/u&gt;&lt;/div&gt;&lt;div&gt;-str __nome&lt;/div&gt;&lt;div&gt;-int __vida&lt;/div&gt;&lt;div&gt;-int __nivel&lt;/div&gt;&lt;div&gt;-int __codigo&lt;/div&gt;&lt;div&gt;#int __ataque&lt;/div&gt;&lt;div&gt;#int __defesa&lt;/div&gt;&lt;div&gt;+str nome&lt;/div&gt;&lt;div&gt;+int nivel&lt;/div&gt;&lt;div&gt;+int codigo&lt;/div&gt;&lt;div&gt;+int ataque&lt;/div&gt;&lt;div&gt;+int defesa&lt;/div&gt;&lt;div&gt;+bool vivo&lt;/div&gt;&lt;div&gt;+int poder_total&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="190" x="520" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;atacar (alvo)&lt;/div&gt;&lt;div&gt;habilidade&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="480" y="320" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+atacar (alvo) : int&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial () : str&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+subir_nivel ()&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;u&gt;+criar_gerreiro (nome) : guerreiro&lt;/u&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;u&gt;+rolar_dado (lados) : int&lt;/u&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;-__validar_vida (valor)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+str () : str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="190" x="520" y="280" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Heroi&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="240" y="400" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Heroi&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="160" x="280" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;experiencia&lt;/div&gt;&lt;div&gt;ataque (inimigo)&lt;/div&gt;&lt;div&gt;habilidade (de classe)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="240" y="440" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+receber_cura(quantidade)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial ()&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+str()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="280" y="520" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;guerreiro&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="80" y="560" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;guerreiro&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="120" y="680" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;mago&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="400" y="560" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;mago&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="460" y="680" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;cajado&lt;/font&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;mana&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;habilidade (de classe)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="400" y="600" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial ()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="460" y="780" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;arqueiro&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="240" y="600" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;arqueiro&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="290" y="720" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;arco e flecha&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;critico&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;habilidade (de classe)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;equipar (itens)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;desequipar (itens)&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="120" width="120" x="240" y="640" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial ()&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+equipar (arma)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+desequipar ()&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="140" x="290" y="800" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;monstro&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="720" y="400" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;monstro&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="840" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;" value="&lt;div align=&quot;center&quot;&gt;recompensas&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;ataque (heroi)&lt;/div&gt;&lt;div align=&quot;center&quot;&gt;habilidade&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="720" y="440" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial ()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="840" y="510" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;golem&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="560" y="560" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;golem&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="680" y="600" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;pedra&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;habilidade (especial)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="560" y="600" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial ()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="680" y="670" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;morto vivo&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="720" y="600" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;morto vivo&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="880" y="640" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;mordida&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;habilidade (especial)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="120" x="720" y="640" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+habilidade_especial ()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="880" y="710" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-21" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-4" style="endArrow=classic;html=1;rounded=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;endFill=1;curved=0;" target="88v2W5Z1vgSPYhW22Xlb-3" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.12" as="geometry">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-16" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-3" style="endArrow=classic;html=1;rounded=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;endFill=1;curved=0;" target="nUcaH6pcj7om3cZjdYMm-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0331" as="geometry">
             <Array as="points">
-              <mxPoint x="300" y="380" />
-              <mxPoint x="510" y="380" />
+              <mxPoint x="380" y="420" />
+              <mxPoint x="550" y="420" />
             </Array>
-            <mxPoint x="600" y="530" as="sourcePoint" />
-            <mxPoint x="650" y="480" as="targetPoint" />
+            <mxPoint x="640" y="570" as="sourcePoint" />
+            <mxPoint x="690" y="520" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-22" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-12" style="endArrow=classic;html=1;rounded=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;endFill=1;curved=0;" target="88v2W5Z1vgSPYhW22Xlb-3" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.12" as="geometry">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-17" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-10" style="endArrow=classic;html=1;rounded=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;endFill=1;curved=0;" target="nUcaH6pcj7om3cZjdYMm-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.5216" as="geometry">
             <Array as="points">
-              <mxPoint x="780" y="380" />
-              <mxPoint x="570" y="380" />
+              <mxPoint x="900" y="420" />
+              <mxPoint x="682.5" y="420" />
             </Array>
-            <mxPoint x="600" y="530" as="sourcePoint" />
-            <mxPoint x="650" y="480" as="targetPoint" />
+            <mxPoint x="640" y="570" as="sourcePoint" />
+            <mxPoint x="690" y="520" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-23" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-6" style="endArrow=classic;html=1;rounded=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;endFill=1;curved=0;" target="88v2W5Z1vgSPYhW22Xlb-5" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.0577" as="geometry">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-18" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-5" style="endArrow=classic;html=1;rounded=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;endFill=1;curved=0;" target="nUcaH6pcj7om3cZjdYMm-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1097" as="geometry">
             <Array as="points">
-              <mxPoint x="170" y="540" />
-              <mxPoint x="260" y="540" />
+              <mxPoint x="240" y="630" />
+              <mxPoint x="300" y="630" />
             </Array>
-            <mxPoint x="600" y="530" as="sourcePoint" />
-            <mxPoint x="650" y="480" as="targetPoint" />
+            <mxPoint x="640" y="570" as="sourcePoint" />
+            <mxPoint x="690" y="520" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-26" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-14" style="endArrow=classic;html=1;rounded=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;endFill=1;curved=0;" target="88v2W5Z1vgSPYhW22Xlb-13" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.2192" as="geometry">
-            <Array as="points">
-              <mxPoint x="620" y="540" />
-              <mxPoint x="740" y="540" />
-            </Array>
-            <mxPoint x="450" y="560" as="sourcePoint" />
-            <mxPoint x="500" y="510" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-27" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-16" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="88v2W5Z1vgSPYhW22Xlb-13" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="700" y="560" as="sourcePoint" />
-            <mxPoint x="750" y="510" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-30" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-16" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="88v2W5Z1vgSPYhW22Xlb-13" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="360" y="480" as="sourcePoint" />
-            <mxPoint x="410" y="430" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;curavel&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="160" y="240" as="geometry" />
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="receber cura (quantidades)" vertex="1">
-          <mxGeometry height="80" width="120" x="160" y="280" as="geometry" />
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;equipavel&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="80" y="400" as="geometry" />
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;equipar itens&lt;/div&gt;&lt;div&gt;desequipar itens&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="80" y="440" as="geometry" />
-        </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-39" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-4" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;flowAnimation=1;curved=0;" target="88v2W5Z1vgSPYhW22Xlb-34" value="">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-21" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-14" style="endArrow=classic;html=1;rounded=0;entryX=0.776;entryY=1.008;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryPerimeter=0;" target="nUcaH6pcj7om3cZjdYMm-11" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="270" y="380" />
-              <mxPoint x="220" y="380" />
+              <mxPoint x="950" y="600" />
             </Array>
-            <mxPoint x="210" y="530" as="sourcePoint" />
-            <mxPoint x="260" y="480" as="targetPoint" />
+            <mxPoint x="480" y="520" as="sourcePoint" />
+            <mxPoint x="530" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div align=&quot;left&quot;&gt;espada&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;ataque (alvo)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;habilidade (de classe)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;equipar (itens)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;desequipar (itens)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="120" width="120" x="80" y="600" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;&lt;b&gt;curavel&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="200" y="280" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-44" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-8" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;curved=0;" target="88v2W5Z1vgSPYhW22Xlb-5" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.2318" as="geometry">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="+receber_cura (quantidades)" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;&lt;b&gt;equipavel&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="120" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+equipar (armas)&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+desequipar ()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-26" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-3" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;flowAnimation=1;curved=0;" target="nUcaH6pcj7om3cZjdYMm-23" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1345" as="geometry">
             <Array as="points">
-              <mxPoint x="460" y="540" />
-              <mxPoint x="340" y="540" />
+              <mxPoint x="300" y="430" />
+              <mxPoint x="280" y="420" />
             </Array>
-            <mxPoint x="290" y="630" as="sourcePoint" />
-            <mxPoint x="340" y="580" as="targetPoint" />
+            <mxPoint x="250" y="570" as="sourcePoint" />
+            <mxPoint x="300" y="520" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-45" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-10" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="88v2W5Z1vgSPYhW22Xlb-5" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="290" y="630" as="sourcePoint" />
-            <mxPoint x="340" y="580" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;&lt;div&gt;+ataque (alvo)&lt;/div&gt;&lt;div&gt;+habilidade_especial ()&lt;/div&gt;&lt;div&gt;+equipar (arma)&lt;/div&gt;&lt;div&gt;+desequipar ()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="140" x="120" y="750" as="geometry" />
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-49" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-10" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.331;exitY=-0.067;exitDx=0;exitDy=0;exitPerimeter=0;" target="88v2W5Z1vgSPYhW22Xlb-37" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.3076" as="geometry">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-28" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-6" style="endArrow=classic;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;curved=0;" target="nUcaH6pcj7om3cZjdYMm-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.5357" as="geometry">
             <Array as="points">
-              <mxPoint x="250" y="560" />
-              <mxPoint x="230" y="540" />
-              <mxPoint x="190" y="510" />
+              <mxPoint x="510" y="630" />
+              <mxPoint x="420" y="630" />
             </Array>
-            <mxPoint x="260" y="550" as="sourcePoint" />
-            <mxPoint x="310" y="500" as="targetPoint" />
+            <mxPoint x="330" y="670" as="sourcePoint" />
+            <mxPoint x="380" y="620" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-51" edge="1" parent="1" source="88v2W5Z1vgSPYhW22Xlb-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="88v2W5Z1vgSPYhW22Xlb-37" value="">
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-29" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="nUcaH6pcj7om3cZjdYMm-4" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="220" y="540" as="sourcePoint" />
-            <mxPoint x="270" y="490" as="targetPoint" />
+            <mxPoint x="330" y="670" as="sourcePoint" />
+            <mxPoint x="380" y="620" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="88v2W5Z1vgSPYhW22Xlb-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;abistrato&amp;gt;&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;personagem&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="120" x="480" y="200" as="geometry" />
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-30" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-8" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.331;exitY=-0.067;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUcaH6pcj7om3cZjdYMm-25" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3008" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="610" />
+              <mxPoint x="240" y="580" />
+            </Array>
+            <mxPoint x="300" y="590" as="sourcePoint" />
+            <mxPoint x="350" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-31" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="nUcaH6pcj7om3cZjdYMm-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="580" as="sourcePoint" />
+            <mxPoint x="310" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&amp;lt;&amp;lt;abistrato&amp;gt;&amp;gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;personagem&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="190" x="520" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;#int _experiencia&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="280" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;-str __espada&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="120" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;-str __arco&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;-float __chance_critico&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="290" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;-int_mana&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+str cajado&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;+int mana&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="460" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;#int _recompensa&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="840" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+str pedra&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="680" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;+str mordida&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="880" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;+ : publico&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;pode ser acessado externamente&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;exemplo: +nome&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="800" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;- : privado&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;detalhe interno da propria classe&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;exemplo: -__vida&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div align=&quot;left&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;# : protegido&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;destinado ao uso interno e pelas subclases&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;exemplo: #_ataque&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="800" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div align=&quot;left&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;u&gt;A&lt;/u&gt;&amp;nbsp;: sublinhado&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;atributo ao metado de classes&lt;/div&gt;&lt;div align=&quot;left&quot;&gt;exemplo: VIDA_MAXIMA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="800" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="nUcaH6pcj7om3cZjdYMm-50" edge="1" parent="1" source="nUcaH6pcj7om3cZjdYMm-12" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="nUcaH6pcj7om3cZjdYMm-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="560" />
+            </Array>
+            <mxPoint x="690" y="540" as="sourcePoint" />
+            <mxPoint x="740" y="490" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
