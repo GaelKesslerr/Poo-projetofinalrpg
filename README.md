@@ -61,3 +61,5 @@ Ana Raquel Marinho de Araújo
 Antonio Hécules
 
 Nathiara Santos
+
+Lucynara Fernandes 
