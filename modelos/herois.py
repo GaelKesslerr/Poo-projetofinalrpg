@@ -140,4 +140,73 @@ class Mago(Heroi):
             raise ValueError("A mana não pode ser negativa.")
         self.__mana = valor
 
-    def
+    def atacar(self, alvo):
+        self._validar_acao(alvo)
+        if self.__mana < Mago.CUSTO_MAGIA:
+            raise ManaInsuficienteError(Mago.CUSTO_MAGIA, self.__mana)
+        self.__mana -= Mago.CUSTO_MAGIA
+        dano = Personagem.calcular_dano(self._ataque + 12, alvo.defesa)
+        alvo.receber_dano(dano)
+        return dano
+
+    def habilidade_especial(self):
+        self._validar_acao()
+        if self.__mana < 30:
+            raise ManaInsuficienteError(30, self.__mana)
+        self.__mana -= 30
+        return f"{self.nome} conjura Bola de Fogo! (Mana restante: {self.__mana})"
+
+    def __str__(self):
+        return super().__str__() + f" | Classe: Mago (Mana: {self.__mana})"
+
+
+class Arqueiro(Heroi, Equipavel):
+    def __init__(self, nome, nivel, vida, ataque, defesa, reino, chance_critico=35):
+        super().__init__(nome, nivel, vida, ataque, defesa, reino)
+        self.chance_critico = chance_critico
+        self.__arma = Arma("Arco Curto", 8, "Arqueiro")
+
+    @property
+    def chance_critico(self):
+        return self.__chance_critico
+
+    @chance_critico.setter
+    def chance_critico(self, valor):
+        if valor < 0 or valor > 100:
+            raise ValueError("A chance de crítico deve estar entre 0 e 100%.")
+        self.__chance_critico = valor
+
+    @property
+    def arma(self):
+        return self.__arma
+
+    def atacar(self, alvo):
+        self._validar_acao(alvo)
+        bonus = self.__arma.bonus_ataque if self.__arma else 0
+        dano_base = Personagem.calcular_dano(self._ataque + bonus, alvo.defesa)
+        rolagem = Personagem.rolar_dado(100)
+        if rolagem <= self.__chance_critico:
+            dano_base *= 2
+        alvo.receber_dano(dano_base)
+        return dano_base
+
+    def habilidade_especial(self):
+        self._validar_acao()
+        return f"{self.nome} dispara Flecha Precisa ({self.__chance_critico}% de chance de crítico)!"
+
+    def equipar(self, arma):
+        if not isinstance(arma, Arma) or arma.tipo_permitido != "Arqueiro":
+            raise ArmaInvalidaError(arma, "Arqueiros só equipam armas do tipo 'Arqueiro'.")
+        self.__arma = arma
+        return f"{self.nome} equipou {arma.nome} (+{arma.bonus_ataque} ATQ)!"
+
+    def desequipar(self):
+        if not self.__arma:
+            raise ArmaInvalidaError("Nenhuma", "O arqueiro não possui arco equipado.")
+        removida = self.__arma.nome
+        self.__arma = None
+        return f"{self.nome} desequipou {removida}."
+
+    def __str__(self):
+        arma_txt = self.__arma.nome if self.__arma else "Desarmado"
+        return super().__str__() + f" | Classe: Arqueiro ({arma_txt})"
