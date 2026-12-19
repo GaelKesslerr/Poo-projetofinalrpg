@@ -5,6 +5,26 @@ from modelos.interfaces import Curavel
 from excecoes.erros import AlvoInvalidoError, PersonagemMortoError
 
 
+class RegistroBatalha:
+    """Classe de registro que representa o resultado de uma batalha."""
+
+    def __init__(self, heroi_nome, monstro_nome, vencedor, turnos):
+        self.heroi_nome = heroi_nome
+        self.monstro_nome = monstro_nome
+        self.vencedor = vencedor
+        self.turnos = turnos
+        self.data_hora = datetime.now().strftime("%d/%m/%Y %H:%M:%S")
+
+    def para_linha(self):
+        return (
+            f"[{self.data_hora}] {self.heroi_nome} vs {self.monstro_nome} "
+            f"| Turnos: {self.turnos} | Vencedor: {self.vencedor}"
+        )
+
+    def __str__(self):
+        return self.para_linha()
+
+
 class Batalha:
     MAX_COMBATENTES = 6
     ARQUIVO_PERSONAGENS = os.path.join("dados", "personagens.txt")
@@ -12,11 +32,16 @@ class Batalha:
 
     def __init__(self):
         self.__herois = []
+        self.__registros = []
         self.__turno = 1
 
     @property
     def herois(self):
         return list(self.__herois)
+
+    @property
+    def registros(self):
+        return list(self.__registros)
 
     @property
     def turno(self):
@@ -89,11 +114,13 @@ class Batalha:
         except FileNotFoundError:
             return "Nenhum arquivo de salvamento encontrado ainda (primeira execução)."
 
-    def registrar_log_batalha(self, resumo):
+    def registrar_log_batalha(self, heroi_nome, monstro_nome, vencedor):
+        registro = RegistroBatalha(heroi_nome, monstro_nome, vencedor, self.__turno - 1)
+        self.__registros.append(registro)
         os.makedirs("dados", exist_ok=True)
-        data_hora = datetime.now().strftime("%d/%m/%Y %H:%M:%S")
         with open(Batalha.ARQUIVO_LOG, "a", encoding="utf-8") as arquivo:
-            arquivo.write(f"[{data_hora}] {resumo}\n")
+            arquivo.write(registro.para_linha() + "\n")
+        return registro
 
     def ler_historico_batalhas(self):
         try:
